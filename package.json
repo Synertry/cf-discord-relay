@@ -30,7 +30,7 @@
 		"sync-labels": "bun .github/scripts/sync-labels.ts"
 	},
 	"dependencies": {
-		"hono": "^5.0.2"
+		"hono": "^5.0.3"
 	},
 	"devDependencies": {
 		"@cloudflare/vitest-plugin": "^1.11.3",
